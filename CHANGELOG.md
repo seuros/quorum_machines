@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.5](https://github.com/seuros/quorum_machines/compare/quorum_machines/v0.3.4...quorum_machines/v0.3.5) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([64debc3](https://github.com/seuros/quorum_machines/commit/64debc3ed1b3803568b82b943c3576824e8661ac))
+
 ## [0.3.4](https://github.com/seuros/quorum_machines/compare/quorum_machines/v0.3.3...quorum_machines/v0.3.4) (2026-11-16)
 
 
